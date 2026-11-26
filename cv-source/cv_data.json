@@ -1,0 +1,324 @@
+{
+ "name": "Harshit Rajshekhar Hiremath",
+ "title": "Undergraduate Researcher · Artificial Intelligence, Machine Learning & Computational Research",
+ "location": "Belagavi, Karnataka, India",
+ "me": [
+  "Harshit Hiremath",
+  "Harshit R. Hiremath",
+  "H. R. Hiremath",
+  "H. Hiremath"
+ ],
+ "contact": [
+  {
+   "label": "Email",
+   "text": "harshithiremath6@gmail.com",
+   "url": "mailto:harshithiremath6@gmail.com"
+  },
+  {
+   "label": "Google Scholar",
+   "text": "Harshit R. Hiremath",
+   "url": "https://scholar.google.com/citations?user=c_Ysjm4AAAAJ&hl=en"
+  },
+  {
+   "label": "ORCID",
+   "text": "0009-0002-4320-5543",
+   "url": "https://orcid.org/0009-0002-4320-5543"
+  },
+  {
+   "label": "OpenReview",
+   "text": "~HARSHIT_R_HIREMATH1",
+   "url": "https://openreview.net/profile?id=%7EHARSHIT_R_HIREMATH1"
+  },
+  {
+   "label": "GitHub",
+   "text": "github.com/Harshit-212",
+   "url": "https://github.com/Harshit-212"
+  },
+  {
+   "label": "LinkedIn",
+   "text": "in/harshit-hiremath-6049872b4",
+   "url": "https://www.linkedin.com/in/harshit-hiremath-6049872b4/"
+  }
+ ],
+ "interests": "Reliability and calibration of machine learning systems; uncertainty estimation and silent failure in deployed models; statistical and Bayesian learning for sequential inference; reliability of large language models under reasoning; computer vision for agriculture; AI for science and sustainability.",
+ "education": [
+  {
+   "what": "B.E., Computer Science and Business Systems (CSBS)",
+   "where": "S. G. Balekundri Institute of Technology, Belagavi — Visvesvaraya Technological University (VTU)",
+   "when": "2023 – 2027 (expected)"
+  },
+  {
+   "what": "Pre-University Course (Class 12), Science",
+   "where": "Prerana PU College",
+   "when": ""
+  },
+  {
+   "what": "Class 10",
+   "where": "Little Scholars Academy",
+   "when": ""
+  }
+ ],
+ "pubgroups": [
+  {
+   "h": "Journal Articles",
+   "prefix": "J",
+   "items": [
+    {
+     "authors": [
+      "Harshit R. Hiremath",
+      "Prakul S. Hiremath",
+      "Shilpa Awati"
+     ],
+     "title": "A Comprehensive Survey on Financial Health and Credit Card Management Practices in India",
+     "venue": "JCER’s Kaleidoscope Journal of Management Research, vol. 2, no. 1, pp. 179–200, January 2026. eISSN 3107-4677.",
+     "status": "Published",
+     "links": [
+      {
+       "t": "doi:10.62801/JKJMR2.12",
+       "u": "https://doi.org/10.62801/JKJMR2.12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Conference Presentations",
+   "prefix": "C",
+   "items": [
+    {
+     "authors": [
+      "Harshit Hiremath",
+      "Shilpa Awati",
+      "Shreyas Kapale"
+     ],
+     "title": "Adversarial Drift in Sequential Inference Systems: A Hidden Failure Mode in Bayesian Estimators",
+     "venue": "5th IEEE International Conference for Advancement in Technology (ICONAT 2026), organised by Rajarambapu Institute of Technology, Rajaramnagar, India, 21–22 September 2026. Paper ID ICONAT2026-1255.",
+     "status": "Presented; IEEE Electronic Publication Agreement completed",
+     "links": []
+    }
+   ]
+  },
+  {
+   "h": "Preprints",
+   "prefix": "P",
+   "items": [
+    {
+     "authors": [
+      "Prakul S. Hiremath",
+      "Harshit R. Hiremath"
+     ],
+     "title": "Sensitivity Uncertainty Alignment in Large Language Models",
+     "venue": "arXiv preprint arXiv:2604.20903, 2026.",
+     "status": "Preprint",
+     "links": [
+      {
+       "t": "arXiv:2604.20903",
+       "u": "https://arxiv.org/abs/2604.20903"
+      }
+     ]
+    },
+    {
+     "authors": [
+      "Prakul S. Hiremath",
+      "Harshit R. Hiremath"
+     ],
+     "title": "Calibration Drift Under Reasoning: How Chain-of-Thought Budgets Induce Overconfidence in Large Language Models",
+     "venue": "arXiv preprint arXiv:2606.11211, 2026.",
+     "status": "Preprint",
+     "links": [
+      {
+       "t": "arXiv:2606.11211",
+       "u": "https://arxiv.org/abs/2606.11211"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Manuscripts Under Review, Submitted and in Preparation",
+   "prefix": "M",
+   "items": [
+    {
+     "authors": [],
+     "title": "More Reasoning Can Hurt Calibration",
+     "venue": "ACL Rolling Review (ARR), 2026.",
+     "status": "Under review",
+     "links": []
+    },
+    {
+     "authors": [],
+     "title": "Hallucination-Aware World Models for Robot Manipulation",
+     "venue": "RSS 2026 Workshop.",
+     "status": "Submitted",
+     "links": []
+    },
+    {
+     "authors": [],
+     "title": "When Confidence Metrics Fail: SUA as a Diagnostic for High-Risk Model Errors",
+     "venue": "Ongoing research; revision in progress toward a planned ICML submission.",
+     "status": "Manuscript in preparation",
+     "links": []
+    },
+    {
+     "authors": [
+      "Prakul S. Hiremath",
+      "Harshit R. Hiremath",
+      "S. C. Hiremath"
+     ],
+     "title": "TIDAL: Temporal AI for Early Detection of Latent Financial Market Instability",
+     "venue": "",
+     "status": "Manuscript",
+     "links": []
+    }
+   ]
+  }
+ ],
+ "research": [
+  {
+   "what": "BioLoop — Microalgae-Based Carbon Capture and Biofuel System",
+   "role": "Co-founder & Chief Operating Officer",
+   "when": "2024 – 2025",
+   "bullets": [
+    "Photobioreactor-based microalgae cultivation for biological CO₂ capture and biofuel conversion research.",
+    "Closed-loop optimisation layer and environmental sensing and monitoring to improve capture efficiency under variable conditions.",
+    "Funded through NAIN 2.0 (₹1,00,000); Indian patent application filed (No. 202641104342)."
+   ]
+  },
+  {
+   "what": "UrjaWave — High Electric Field Hydrogen Production System",
+   "role": "",
+   "when": "2024 – 2025",
+   "bullets": [
+    "Built an energy-efficiency model for capacitor-assisted electrolysis (HIEFCAE) to minimise energy consumption while improving hydrogen yield.",
+    "Funded through NAIN 2.0 (₹2,00,000)."
+   ]
+  },
+  {
+   "what": "AI-Based Arecanut Health and Harvest Decision Support",
+   "role": "Team Leader",
+   "when": "2025 – present",
+   "bullets": [
+    "Developing YOLO-based computer-vision models for arecanut condition assessment and ripeness classification to support harvest decisions.",
+    "Completed a MATLAB simulation of the detection and decision-support pipeline; software prototype with a FastAPI backend, React/TypeScript interface and MySQL workflow.",
+    "Currently at the software/model design stage; drone hardware has not yet been built or integrated."
+   ]
+  },
+  {
+   "what": "Research on Reliability and Calibration of ML Systems",
+   "role": "",
+   "when": "",
+   "bullets": [
+    "Analysed how temporally consistent perturbations cause unbounded drift in Kalman-type estimators while reported covariance stays confident; proposed a bias-aware augmented estimator [C1].",
+    "Co-authored work on sensitivity–uncertainty alignment and on calibration drift under chain-of-thought reasoning in large language models [P1, P2]."
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "what": "EcoWave — AI-Based Smart Traffic Optimisation (concept)",
+   "when": "2024",
+   "text": "Adaptive traffic-signal control concept using V2X communication data, developed and presented as a system design rather than a deployed implementation. Received formal appreciation from the Deputy Commissioner of Police, Belagavi."
+  },
+  {
+   "what": "Hospital Management System",
+   "when": "2024",
+   "text": "Python and MySQL application for patient records, billing and appointment scheduling."
+  },
+  {
+   "what": "Parallel Image Blur & Filter Processing",
+   "when": "",
+   "text": "Parallelised blur and filter operations on images in Python to study performance gains from parallelisation."
+  },
+  {
+   "what": "Password Security & Hashing System",
+   "when": "",
+   "text": "Password hashing techniques for secure credential storage."
+  }
+ ],
+ "grants": [
+  {
+   "what": "FKCCI Inno Manthan 2026 — grant accompanying First Prize (BioLoop)",
+   "amt": "₹2,50,000",
+   "when": "2026"
+  },
+  {
+   "what": "NAIN 2.0 — government funding (UrjaWave)",
+   "amt": "₹2,00,000",
+   "when": ""
+  },
+  {
+   "what": "NAIN 2.0 — government funding (BioLoop)",
+   "amt": "₹1,00,000",
+   "when": ""
+  },
+  {
+   "what": "KAHER Vice Chancellor’s Research Grant — Deep Learning & Multimodal AI Diagnosis (grant received; project yet to commence)",
+   "amt": "₹25,000",
+   "when": ""
+  }
+ ],
+ "awards": [
+  {
+   "what": "First Prize, FKCCI Inno Manthan 2026 (BioLoop)",
+   "when": "2026"
+  },
+  {
+   "what": "Top 15, Casebook on the Real-World Impact of AI in Energy — India-AI Impact Summit 2026 (national level)",
+   "when": "2026"
+  },
+  {
+   "what": "MP Commendation for BioLoop, Government of Karnataka",
+   "when": ""
+  },
+  {
+   "what": "Formal appreciation from the Deputy Commissioner of Police, Belagavi (EcoWave concept)",
+   "when": "2024"
+  }
+ ],
+ "ip": [
+  {
+   "what": "BioLoop — Indian Patent Application No. 202641104342",
+   "status": "Application filed (not granted)"
+  }
+ ],
+ "skills": [
+  {
+   "h": "Programming",
+   "v": "Python · SQL · Java (fundamentals) · C (fundamentals)"
+  },
+  {
+   "h": "Machine learning",
+   "v": "Machine learning · Deep learning · Model training & evaluation · Calibration & uncertainty analysis · Computer vision (Ultralytics YOLO)"
+  },
+  {
+   "h": "Systems & tools",
+   "v": "MATLAB · FastAPI · React / TypeScript · MySQL · ESP32 & sensor integration · Git / GitHub"
+  },
+  {
+   "h": "Core CS",
+   "v": "Data structures & algorithms · DBMS · Operating systems · Computer networks"
+  }
+ ],
+ "development": [
+  {
+   "what": "NAIN 2.0 — Design Thinking & Venture Readiness STTP",
+   "when": "Mar – Apr 2025"
+  },
+  {
+   "what": "Public Transit Optimisation — IEI Belgaum",
+   "when": "Mar 2025"
+  },
+  {
+   "what": "Bio-Pharma Ventures — KLE College of Pharmacy",
+   "when": "Aug 2025"
+  },
+  {
+   "what": "Rakuten Technology Conference — AI-nization4.all",
+   "when": "Nov 2024"
+  },
+  {
+   "what": "LinkedIn Learning — Introduction to Career Skills in Software Development",
+   "when": "Nov 2024"
+  }
+ ]
+}
